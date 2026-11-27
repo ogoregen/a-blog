@@ -73,4 +73,3 @@ date: 2026-05-23
 - [erenha.li](https://erenha.li)
 - [monata.me](https://monata.me)
 - [ssduman.com](https://ssduman.com)
-- [ogoregen.com](https://ogoregen.com)
